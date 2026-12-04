@@ -4,6 +4,12 @@
 
 Software engineer in identity and access (IAM/CIAM) for banks and fintechs. I led the consolidation of the Stone group's merchant login (21M users) and the authentication and authorization platform of Itaú Unibanco's Banking as a Service, which served PIX, Brazil's instant payment system. I bring that identity lens to AI agents.
 
+- MSc Cyber Security, University of London / Royal Holloway (in progress)
+- Postgraduate degree in Cybersecurity and Data Governance, PUC Minas
+- Security vulnerability S1412199 credited by Oracle Academy (2023)
+
+**21M** users moved to one login across the Stone group · **29M** PIX requests a day served by the Itaú platform I led
+
 [fortino.me](https://fortino.me) ([PT](https://fortino.me/pt/) · [ES](https://fortino.me/es/)) · [LinkedIn](https://www.linkedin.com/in/vinicius-fortino/) · [Medium](https://medium.com/fortino-lab)
 
 Contact: reach me on [LinkedIn](https://www.linkedin.com/in/vinicius-fortino/).
